@@ -1,0 +1,8 @@
+{
+  "name": "nonprofits-opportunity-pipeline",
+  "version": "2.0.0",
+  "description": "For nonprofits and social enterprises: set up your organisation's profile once, then find, score and track opportunities (grants, CSR, fellowships, prizes, partners, donors), write and evaluate applications, record every one word for word, and turn results into learnings and principles. Records live in your own Google Sheets by default, or another tool you choose.",
+  "author": { "name": "Abhijit Sinha" },
+  "license": "MIT",
+  "keywords": ["nonprofit", "fundraising", "grants", "lead generation", "applications", "proposal evaluation", "learning"]
+}
